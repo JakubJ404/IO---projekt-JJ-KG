@@ -2,7 +2,7 @@ Standardy kodowania w projekcie:
 1. Nazwy:
 * atrybuty - z małej litery (np. imie)
 * klasy - z dużej litery (np. Sprzedający)
-* metody - z małej litery, jeśli nazwa składa się z więcej niż jednego słowa - zaczynamy z małej, każde kolejne słowo z dużej litery (np. blokujKonto)
+* metody - z małej litery, jeśli nazwa składa się z więcej niż jednego słowa - zaczynamy każde słowo z dużej litery (np. BlokujKonto)
 * pliki - nazwa pliku odpowiada nazwie konkretnej klasy, z małej litery (np. kupujacy.h, administrator.cpp)
 
 2. Formatowanie kodu:
