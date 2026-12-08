@@ -2,7 +2,7 @@
 using namespace std;
 
 
-class Przemdiot{
+class Przedmiot{
 private:
     int IDprzedmiotu;
 public:
