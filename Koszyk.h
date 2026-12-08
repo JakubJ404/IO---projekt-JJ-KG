@@ -5,5 +5,6 @@ private:
     float lacznykoszt;
 public:
     void DodajPrzedmiot(float cena);
+    void UsunPrzedmiot(float cena);
     void PrzejdzDoPlatnosci();
 }
