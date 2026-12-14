@@ -12,6 +12,7 @@ public:
     string kategoria;
     string stan;
 
-    void AktualizujOpis(const string& nowyOpis);
+    int PobierzID() const { return IDprzedmiotu; }
+    void AktualizujOpis(string& nowyOpis);
     void ZmienCene(float nowaCena);
 };

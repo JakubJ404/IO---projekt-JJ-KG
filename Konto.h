@@ -1,13 +1,13 @@
 #include <string>
 #include "Koszyk.h"
-#include "Uzytkownik.h"
+
 using namespace std;
 
-class Konto{
+class Konto : protected Uzytkownik{
 private:
     int IDkonta;
     string typkonta;
-    date datautworzenia;
+    string datautworzenia;
     bool zweryfikowane;
     Koszyk koszyk;
 public:

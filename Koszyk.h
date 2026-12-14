@@ -1,4 +1,8 @@
-class Koszyk{
+#include <iostream>
+
+using namespace std;
+
+class Koszyk {
 private:
     int IDkoszyka;
     int iloscprzedmiotow;
@@ -7,4 +11,4 @@ public:
     void DodajPrzedmiot(float cena);
     void UsunPrzedmiot(float cena);
     void PrzejdzDoPlatnosci();
-}
+};
