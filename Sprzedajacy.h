@@ -1,10 +1,11 @@
-#include <iostream>
+#pragma once
 #include <string>
 #include "Uzytkownik.h"
-using namespace std;
+#include "Przedmiot.h"
 
 class Sprzedawca : public Uzytkownik {
 public:
-	void WystawPrzedmiot(string nowyOpis, string nowyTytul, float nowaCena, string nowaKategoria, string nowyStan);
-	void ZarzadzajOfertami(string& nowyOpis, string& nowyTytul, float& nowaCena);
+    void WystawPrzedmiot(Przedmiot& przedmiot, const std::string& nowyOpis, const std::string& nowyTytul,
+        float nowaCena, const std::string& nowaKategoria, const std::string& nowyStan);
+    void ZarzadzajOfertami(Przedmiot& przedmiot, std::string& nowyOpis, std::string& nowyTytul, float& nowaCena);
 };

@@ -1,8 +1,9 @@
+#pragma once
 #include <string>
 using namespace std;
 
 
-class Przedmiot{
+class Przedmiot {
 private:
     int IDprzedmiotu;
 public:

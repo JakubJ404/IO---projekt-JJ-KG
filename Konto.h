@@ -1,5 +1,7 @@
+#pragma once
 #include <string>
 #include "Koszyk.h"
+#include "Uzytkownik.h"
 
 using namespace std;
 

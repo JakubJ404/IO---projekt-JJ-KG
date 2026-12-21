@@ -2,6 +2,7 @@
 #include <string>
 #include "Przedmiot.h"
 #include "Kupujacy.h"
+#include <vector>
 
 using namespace std;
 

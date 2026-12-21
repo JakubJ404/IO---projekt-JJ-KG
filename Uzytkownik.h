@@ -1,8 +1,9 @@
-﻿#include "Konto.h"
+﻿#pragma once
 #include <string>
 #include <iostream>
 using namespace std;
 
+class Konto;
 
 class Uzytkownik
 {
